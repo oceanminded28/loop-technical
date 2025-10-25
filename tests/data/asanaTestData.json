@@ -1,0 +1,51 @@
+{
+  "login": {
+    "email": "admin",
+    "password": "password123",
+    "url": "https://animated-gingersnap-8cf7f2.netlify.app/"
+  },
+  "testCases": [
+    {
+      "name": "Test Case 1: Verify Implement user authentication in Web Application To Do",
+      "project": "Web Application",
+      "task": "Implement user authentication",
+      "column": "To Do",
+      "tags": ["Feature", "High Priority"]
+    },
+    {
+      "name": "Test Case 2: Verify Fix navigation bug in Web Application To Do",
+      "project": "Web Application",
+      "task": "Fix navigation bug",
+      "column": "To Do",
+      "tags": ["Bug"]
+    },
+    {
+      "name": "Test Case 3: Verify Design system updates in Web Application In Progress",
+      "project": "Web Application",
+      "task": "Design system updates",
+      "column": "In Progress",
+      "tags": ["Design"]
+    },
+    {
+      "name": "Test Case 4: Verify Push notification system in Mobile Application To Do",
+      "project": "Mobile Application",
+      "task": "Push notification system",
+      "column": "To Do",
+      "tags": ["Feature"]
+    },
+    {
+      "name": "Test Case 5: Verify Offline mode in Mobile Application In Progress",
+      "project": "Mobile Application",
+      "task": "Offline mode",
+      "column": "In Progress",
+      "tags": ["Feature", "High Priority"]
+    },
+    {
+      "name": "Test Case 6: Verify App icon design in Mobile Application Done",
+      "project": "Mobile Application",
+      "task": "App icon design",
+      "column": "Done",
+      "tags": ["Design"]
+    }
+  ]
+}
