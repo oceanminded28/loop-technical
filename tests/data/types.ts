@@ -1,22 +1,18 @@
-export interface TestScenario {
-  id: string;
-  description: string;
-  enabled?: boolean;
-  project: string;
-  task: TaskDetails;
+export interface LoginCredentials {
+  email: string;
+  password: string;
+  url: string;
 }
 
-export interface TaskDetails {
+export interface TestCase {
   name: string;
+  project: string;
+  task: string;
   column: string;
   tags: string[];
 }
 
 export interface TestData {
-  credentials: {
-    email: string;
-    password: string;
-  };
-  baseUrl: string;
-  scenarios: TestScenario[];
+  login: LoginCredentials;
+  testCases: TestCase[];
 }

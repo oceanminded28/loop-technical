@@ -1,19 +1,22 @@
-import { test, expect } from '@playwright/test';
+import { test } from '@playwright/test';
+import { DashboardPage } from './pages/dashboardPage';
 import testData from './data/asanaTestData.json';
+import type { TestCase, TestData } from './data/types';
 
-testData.testCases.forEach(({ name, project, task, column, tags }) => {
-  test(name, async ({ page }) => {
-    await page.goto(testData.login.url);
+const data = testData as TestData;
+
+data.testCases.forEach((testCase: TestCase) => {
+  test(testCase.name, async ({ page }) => {
+    const dashboard = new DashboardPage(page);
+    
+    // Navigate to application
+    await page.goto(data.login.url);
     await page.waitForLoadState('networkidle');
     
-    // Navigate and verify
-    await page.click(`text="${project}"`);
-    await expect(page.locator(`text="${task}"`)).toBeVisible();
-    await expect(page.locator(`text="${column}"`)).toBeVisible();
-    
-    // Verify tags
-    for (const tag of tags) {
-      await expect(page.locator(`text="${tag}"`).first()).toBeVisible();
-    }
+    // Execute test steps using Page Object Model
+    await dashboard.navigateToProject(testCase.project);
+    await dashboard.verifyTaskVisible(testCase.task);
+    await dashboard.verifyColumnVisible(testCase.column);
+    await dashboard.verifyTagsVisible(testCase.tags);
   });
 });
