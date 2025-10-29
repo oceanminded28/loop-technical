@@ -9,11 +9,9 @@ data.testCases.forEach((testCase: TestCase) => {
   test(testCase.name, async ({ page }) => {
     const dashboard = new DashboardPage(page);
     
-    // Navigate to application
     await page.goto(data.login.url);
     await page.waitForLoadState('networkidle');
     
-    // Execute test steps using Page Object Model
     await dashboard.navigateToProject(testCase.project);
     await dashboard.verifyTaskVisible(testCase.task);
     await dashboard.verifyColumnVisible(testCase.column);

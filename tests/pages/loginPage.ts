@@ -15,21 +15,17 @@ export class LoginPage {
   }
 
   async login(email: string, password: string): Promise<void> {
-    // Fill email/username
     const emailInput = this.page.locator('input#username').first();
     await emailInput.waitFor({ state: 'visible', timeout: 10000 });
     await emailInput.fill(email);
 
-    // Fill password
     const passwordInput = this.page.locator('input#password').first();
     await passwordInput.waitFor({ state: 'visible', timeout: 10000 });
     await passwordInput.fill(password);
 
-    // Submit form
     const submitButton = this.page.locator('button[type="submit"]').first();
     await submitButton.click();
 
-    // Wait for navigation to complete
     await this.page.waitForLoadState('networkidle');
   }
 

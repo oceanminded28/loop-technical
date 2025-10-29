@@ -13,12 +13,10 @@ setup('authenticate', async ({ page }) => {
   await loginPage.navigate();
   await loginPage.login(data.login.email, data.login.password);
   
-  // Wait for successful login
   const isLoggedIn = await loginPage.isLoginSuccessful();
   expect(isLoggedIn, 'Login should be successful').toBeTruthy();
   
   // Save authentication state
   await page.context().storageState({ path: authFile });
-  
   console.log('✅ Authentication state saved to:', authFile);
 });
