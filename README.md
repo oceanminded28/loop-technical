@@ -1,10 +1,10 @@
-## 🎯 Project Overview
+## Project Overview
 
 This project implements automated testing for a demo Asana-like application with 6 test cases covering task verification across different projects and columns.
 
 **Demo App:** https://animated-gingersnap-8cf7f2.netlify.app/
 
-## ✨ Key Features
+## Key Features
 
 - **Data-Driven Architecture** - Test scenarios defined in JSON
 - **Authentication State Reuse** - Login once
@@ -14,14 +14,14 @@ This project implements automated testing for a demo Asana-like application with
 
 ## 📋 Test Cases
 
-1. ✅ Verify "Implement user authentication" in Web Application → To Do
-2. ✅ Verify "Fix navigation bug" in Web Application → To Do  
-3. ✅ Verify "Design system updates" in Web Application → In Progress
-4. ✅ Verify "Push notification system" in Mobile Application → To Do
-5. ✅ Verify "Offline mode" in Mobile Application → In Progress
-6. ✅ Verify "App icon design" in Mobile Application → Done
+1. Verify "Implement user authentication" in Web Application → To Do
+2. Verify "Fix navigation bug" in Web Application → To Do  
+3. Verify "Design system updates" in Web Application → In Progress
+4. Verify "Push notification system" in Mobile Application → To Do
+5. Verify "Offline mode" in Mobile Application → In Progress
+6. Verify "App icon design" in Mobile Application → Done
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -42,7 +42,7 @@ pnpm install
 pnpm exec playwright install
 ```
 
-## 🧪 Running Tests
+## Running Tests
 
 ```bash
 # Run all tests
@@ -61,7 +61,7 @@ pnpm test:debug
 pnpm report
 ```
 
-## 🏗️ Architecture
+## Architecture
 
 ### Data-Driven Testing
 
@@ -98,7 +98,7 @@ Encapsulates page interactions for better maintainability:
 - `LoginPage` - Handles authentication
 - `DashboardPage` - Handles project navigation and task verification
 
-## 🔧 Configuration
+## Configuration
 
 ### Adding New Test Cases
 
@@ -129,7 +129,7 @@ pnpm exec playwright test --project=firefox
 pnpm exec playwright test --project=webkit
 ```
 
-## 📊 Test Execution Performance
+## Test Execution Performance
 
 - **Without auth reuse:** ~45-60 seconds (6 logins)
 - **With auth reuse:** ~12-20 seconds (1 login)
